@@ -28,8 +28,8 @@ export default function LenDenScreen() {
   const { colors } = useTheme();
   const styles = useMemo(() => makeStyles(colors), [colors]);
   const SIDE_INFO = {
-    dena: { label: "দেনা", sub: "Money I owe", color: colors.owe },
-    lena: { label: "পাওনা", sub: "Money owed to me", color: colors.owed },
+    dena: { label: "Dena", sub: "Money I owe", color: colors.owe },
+    lena: { label: "Paona", sub: "Money owed to me", color: colors.owed },
   };
   const [balances, setBalances] = useState([]); // { id, name, balance } balance>0 = lena, <0 = dena
   const [history, setHistory] = useState([]);
